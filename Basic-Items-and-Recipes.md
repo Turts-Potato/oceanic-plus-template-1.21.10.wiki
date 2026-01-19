@@ -1,4 +1,4 @@
-Frogs got a bunch of new stuff, so this page will explain it all
+This page is dedicated to the basic items and recipes of the mod
 
 ##  Frog Hide <img width="16" height="16" alt="frog_hide" src="https://github.com/user-attachments/assets/da2747ae-b33a-443d-bd21-39e9afe78ff8" />
 This is the Frog equivalent to Rabbit Hide and Leather. Frogs can drop Frog Hide when killed, but it can also be crafted with a Rabbit Hide and slimeball. they can be given by cats as a morning gift, fished up as junk, and it can be found in villager fisher and tannery chests
