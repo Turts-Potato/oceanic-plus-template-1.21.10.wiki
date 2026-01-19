@@ -29,15 +29,25 @@ They are the fourth-highest tier of leggings, having the same armor points as ch
 
 These pieces of armor are purely cosmetic and are found in underwater ruin chests, shipwreck supply chests, and village tannery chests.
 
-## Misc <img width="16" height="16" alt="Wburnt_frog" src="https://github.com/user-attachments/assets/d8a94371-98fe-4ea4-99a8-b463d3b618ee" /> <img width="16" height="16" alt="ochre_froglight_side" src="https://github.com/user-attachments/assets/d9290c09-7e91-4abb-b3ff-d2948a061eb7" /> <img width="16" height="16" alt="pearlescent_froglight_side" src="https://github.com/user-attachments/assets/2fd7efee-7aa9-458e-b7be-08532cff5457" /> <img width="16" height="16" alt="verdant_froglight_side" src="https://github.com/user-attachments/assets/1749fe28-39a2-4e0d-af49-1be1d01342a1" />
-Frog Hide and the Frog armor set can be smelted to create Burnt Frog, which restores 3 hunger and 1.5 hunger saturation.
+## Nautilus Chestplate <img width="16" height="16" alt="nautilus_chestplate" src="https://github.com/user-attachments/assets/f9dad292-8fc9-4d8f-8aaf-c57692865c31" />
 
+The Nautilus Chestplate is a chestplate variant crafted from Nautilus Shells.
+
+<img width="248" height="124" alt="2026-01-18_16 38 43" src="https://github.com/user-attachments/assets/3f1ac2b3-ae5a-4f08-abea-41a0931013aa" />
+
+It is the second-highest tier of chestplate, having the same armor points and armor toughness as a diamond chestplate but with higher durability and 10% knockback immunity. When equipped, it grants +1 oxygen, akin to respiration 1.
+
+## Burnt Frog <img width="16" height="16" alt="Wburnt_frog" src="https://github.com/user-attachments/assets/d8a94371-98fe-4ea4-99a8-b463d3b618ee" />
+
+Frog Hide and the Frog armor set can be smelted to create Burnt Frog, which restores 3 hunger and 1.5 hunger saturation.
 
 <img width="180" height="124" alt="hide" src="https://github.com/user-attachments/assets/71bcaa52-3c14-45f5-afa3-c2dd2b903d32" />
 <img width="180" height="124" alt="hat" src="https://github.com/user-attachments/assets/b1a09797-dc4e-4d79-b19b-d8bdbe915865" />
 <img width="180" height="124" alt="chest" src="https://github.com/user-attachments/assets/ac9fc5a1-54fa-4b0c-b2cf-2944b49e9eb9" />
 <img width="180" height="124" alt="leg" src="https://github.com/user-attachments/assets/b81f0c03-0ada-4771-9c78-5a648e806b4b" />
 <img width="180" height="124" alt="boot" src="https://github.com/user-attachments/assets/0db86362-85b1-4dff-8c4b-74814c9aef78" />
+
+## Froglights <img width="16" height="16" alt="ochre_froglight_side" src="https://github.com/user-attachments/assets/d9290c09-7e91-4abb-b3ff-d2948a061eb7" /> <img width="16" height="16" alt="pearlescent_froglight_side" src="https://github.com/user-attachments/assets/2fd7efee-7aa9-458e-b7be-08532cff5457" /> <img width="16" height="16" alt="verdant_froglight_side" src="https://github.com/user-attachments/assets/1749fe28-39a2-4e0d-af49-1be1d01342a1" />
 
 Froglights can be crafted with 4 Frog Hide, 1 Glowstone Block, and 4 dye of the corresponding color.
 
