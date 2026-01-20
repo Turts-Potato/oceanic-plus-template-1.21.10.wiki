@@ -10,10 +10,8 @@ Awakening Upgrades are dropped by Elder Guardians. They are crafted like other t
 
 Awakened armor pieces are upgraded versions of the normal armor, created by using an Awakening Upgrade and a Prismarine Shard in a smithing table.
 
-<img width="229" height="50" alt="2026-01-19_21 49 45" src="https://github.com/user-attachments/assets/986e15cf-9801-4cc6-9274-090bc46c28b5" />
-<img width="229" height="50" alt="2026-01-19_21 49 50" src="https://github.com/user-attachments/assets/e56aea85-ce43-457f-848a-a5273c5ceaee" />
-<img width="229" height="50" alt="2026-01-19_21 49 57" src="https://github.com/user-attachments/assets/70759e0c-17c0-48df-a8b7-f7e613eaae66" />
-<img width="229" height="50" alt="2026-01-19_21 50 03" src="https://github.com/user-attachments/assets/b1f7250d-ae7d-442c-81f7-9ac1907ac546" />
+<img width="229" height="50" alt="2026-01-19_21 49 45" src="https://github.com/user-attachments/assets/986e15cf-9801-4cc6-9274-090bc46c28b5" /> <img width="229" height="50" alt="2026-01-19_21 49 50" src="https://github.com/user-attachments/assets/e56aea85-ce43-457f-848a-a5273c5ceaee" />
+<img width="229" height="50" alt="2026-01-19_21 49 57" src="https://github.com/user-attachments/assets/70759e0c-17c0-48df-a8b7-f7e613eaae66" /> <img width="229" height="50" alt="2026-01-19_21 50 03" src="https://github.com/user-attachments/assets/b1f7250d-ae7d-442c-81f7-9ac1907ac546" />
 
 
 
