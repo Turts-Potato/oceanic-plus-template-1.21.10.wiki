@@ -5,8 +5,8 @@ This page covers changes to vanilla items and mechanics
 * Turtles take less time to hatch
 * Turtle eggs now drop from breaking the block without silk touch
 * Killing turtles has a 55% chance of dropping a scute
-* Turtle Helmet gives 20 seconds of water breathing instead of 10
-* Turtle Helmet gives underwater mining speed, essentially giving the player aqua affinity
+* Turtle Shell gives 20 seconds of water breathing instead of 10
+* Turtle Shell gives underwater mining speed, essentially giving the player aqua affinity
 
 ## Misc
 * Killing drowned has a 35% chance of dropping a nautilus shell
