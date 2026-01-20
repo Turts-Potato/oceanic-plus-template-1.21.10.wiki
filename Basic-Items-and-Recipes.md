@@ -25,7 +25,7 @@ They are the fourth-highest tier of leggings, having the same armor points as ch
 
 <img width="244" height="138" alt="2026-01-18_19 19 49" src="https://github.com/user-attachments/assets/d8c70ae6-a742-4bbf-86f3-de83136805d8" />
 
-## Frog Chestplate and Helmet <img width="16" height="16" alt="frog_chestplate" src="https://github.com/user-attachments/assets/d1fdce92-b321-45c5-b2cd-d85e4dd6b336" /> <img width="16" height="16" alt="frog_hat" src="https://github.com/user-attachments/assets/6c3956c8-7d6c-4a85-8d92-617e2dd8d67a" />
+## Frog Helmet and Chestplate <img width="16" height="16" alt="frog_hat" src="https://github.com/user-attachments/assets/6c3956c8-7d6c-4a85-8d92-617e2dd8d67a" /> <img width="16" height="16" alt="frog_chestplate" src="https://github.com/user-attachments/assets/d1fdce92-b321-45c5-b2cd-d85e4dd6b336" />
 
 These pieces of armor are purely cosmetic and are found in underwater ruin chests, shipwreck supply chests, and village tannery chests.
 
