@@ -54,3 +54,7 @@ Froglights can be crafted with 4 Frog Hide, 1 Glowstone Block, and 4 dye of the 
 <img width="248" height="124" alt="2026-01-18_17 46 53" src="https://github.com/user-attachments/assets/272c2fff-102d-4342-83ba-e3519fb57639" />
 <img width="248" height="124" alt="2026-01-18_17 46 49" src="https://github.com/user-attachments/assets/7a71593b-8705-4643-9a5f-981c52e3e36e" />
 <img width="248" height="124" alt="2026-01-18_17 46 52" src="https://github.com/user-attachments/assets/9895e1ea-b420-43c9-9d32-1047ae0ff680" />
+
+## Toggles
+
+This mod has 2 togglable options. The first is "Require Crouch for Jump Boost". When enabled, the Jump Boost granted by the Frog armor will not refresh unless the player is crouching. The second is "Use Vanilla Step Sounds". When disabled, Frog Boots will make a slime block sound effect while walking.
